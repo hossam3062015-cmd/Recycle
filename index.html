@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123d32">
+<title>دَوْرَة | معًا لكوكب أنظف</title>
+<style>
+:root{--green:#1f7a55;--dark:#123d32;--lime:#d7f36a;--cream:#f6f8ef;--ink:#18352c;--muted:#66776e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.8}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:rgba(246,248,239,.94);position:sticky;top:0;z-index:5;border-bottom:1px solid #e3eadf;backdrop-filter:blur(12px)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:25px;font-weight:900;color:var(--dark);display:flex;align-items:center;gap:9px}.brand-mark{width:38px;height:38px;border-radius:13px;background:var(--lime);display:grid;place-items:center;font-size:22px}
+.links{display:flex;gap:25px;font-size:14px;color:#52675d}.links a:hover{color:var(--green)}.nav-btn,.btn{display:inline-block;background:var(--green);color:white;padding:11px 20px;border-radius:30px;font-weight:bold;border:0;cursor:pointer;font-size:14px}.nav-btn:hover,.btn:hover{background:var(--dark)}
+.hero{padding:70px 0 60px;background:radial-gradient(circle at 15% 20%,#e2f3c4 0,transparent 30%),linear-gradient(135deg,#f6f8ef,#eaf3e5)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px}.eyebrow{color:var(--green);font-weight:bold;font-size:14px}.hero h1{font-size:clamp(38px,5vw,62px);line-height:1.25;margin:12px 0 18px;color:var(--dark)}.hero h1 span{color:var(--green)}.hero p{color:var(--muted);max-width:570px;font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.btn.light{background:white;color:var(--dark);border:1px solid #dce7d9}
+.art{min-height:340px;border-radius:34px;background:var(--dark);position:relative;overflow:hidden;display:grid;place-items:center;color:white}.sun{position:absolute;width:230px;height:230px;border-radius:50%;background:var(--lime);top:35px;left:55px;opacity:.95}.earth{font-size:140px;z-index:1;filter:drop-shadow(0 18px 12px #071d1680)}.leaf{position:absolute;font-size:58px}.l1{right:35px;top:30px}.l2{left:42px;bottom:28px}.l3{right:60px;bottom:35px;font-size:38px}
+section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head h2{font-size:34px;color:var(--dark);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e7ede3;border-radius:22px;padding:25px;box-shadow:0 8px 25px #18352c08}.icon{width:52px;height:52px;border-radius:16px;background:#edf7df;display:grid;place-items:center;font-size:27px}.card h3{margin:13px 0 5px;color:var(--dark)}.card p{margin:0;color:var(--muted);font-size:14px}
+.steps{background:#eaf2e5}.step-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.step{background:#fff;border-radius:18px;padding:22px}.num{font-size:13px;font-weight:bold;color:var(--green);background:#eff8df;border-radius:30px;padding:4px 11px}.step h3{margin:12px 0 4px;font-size:17px}.step p{font-size:13px;color:var(--muted);margin:0}
+.challenge{background:var(--dark);color:white;border-radius:28px;padding:38px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:25px}.challenge h2{font-size:30px;margin:0 0 6px}.challenge p{color:#d1e1d7;margin:0}.challenge .btn{background:var(--lime);color:var(--dark);white-space:nowrap}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.fact{text-align:center;padding:24px;background:#fff;border-radius:20px}.fact strong{display:block;font-size:32px;color:var(--green)}.fact span{font-size:14px;color:var(--muted)}
+footer{background:#0c2d25;color:#d8e7dd;padding:35px 0;text-align:center}footer strong{color:var(--lime)}footer p{margin:5px 0 0;font-size:13px;color:#a9c0b3}
+@media(max-width:760px){.links{display:none}.hero-grid{grid-template-columns:1fr}.art{min-height:260px}.cards{grid-template-columns:1fr}.step-grid{grid-template-columns:1fr 1fr}.challenge{grid-template-columns:1fr}.facts{grid-template-columns:1fr}.hero{padding-top:48px}section{padding:55px 0}}
+@media(max-width:420px){.step-grid{grid-template-columns:1fr}.nav-btn{padding:9px 13px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#"><span class="brand-mark">♻</span> دَوْرَة</a>
+<div class="links"><a href="#about">عن إعادة التدوير</a><a href="#materials">ماذا نعيد تدويره؟</a><a href="#steps">كيف نبدأ؟</a><a href="#challenge">شارك</a></div>
+<a class="nav-btn" href="#challenge">ابدأ التغيير</a>
+</nav></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div><div class="eyebrow">خطوة صغيرة… أثر كبير 🌱</div><h1>خلّي للنفايات<br><span>دَوْرَة جديدة</span></h1>
+<p>إعادة التدوير مش مجرد فرز للقمامة؛ دي طريقة بسيطة نحافظ بيها على مواردنا، ونقلل التلوث، ونسيب كوكب أنضف للأجيال الجاية.</p>
+<div class="actions"><a class="btn" href="#steps">اتعلم تبدأ منين</a><a class="btn light" href="#about">اكتشف الفكرة</a></div></div>
+<div class="art" aria-label="رسم توضيحي للأرض والطبيعة"><div class="sun"></div><span class="leaf l1">🍃</span><span class="earth">🌍</span><span class="leaf l2">🌿</span><span class="leaf l3">♻️</span></div>
+</div></section>
+<section id="about"><div class="wrap"><div class="section-head"><h2>يعني إيه إعادة تدوير؟</h2><p>هي تحويل المواد المستعملة إلى مواد أو منتجات جديدة بدل ما تتحول إلى مخلفات تضر البيئة.</p></div>
+<div class="cards">
+<article class="card"><div class="icon">🌳</div><h3>نحافظ على الموارد</h3><p>إعادة استخدام الورق والمعادن والبلاستيك تقلل الحاجة إلى استخراج مواد خام جديدة.</p></article>
+<article class="card"><div class="icon">💧</div><h3>نقلل التلوث</h3><p>تقليل المخلفات يساعد في حماية التربة والمياه والهواء من التلوث.</p></article>
+<article class="card"><div class="icon">⚡</div><h3>نوفر الطاقة</h3><p>تصنيع منتجات من مواد معاد تدويرها قد يحتاج طاقة أقل من تصنيعها من خامات جديدة.</p></article>
+</div></div></section>
+<section id="materials" class="steps"><div class="wrap"><div class="section-head"><h2>إيه اللي ممكن نعيد تدويره؟</h2><p>ابدأ بفصل المواد النظيفة والجافة، وتأكد من تعليمات مركز التدوير في منطقتك.</p></div>
+<div class="cards">
+<article class="card"><div class="icon">📄</div><h3>الورق والكرتون</h3><p>مثل الجرائد والصناديق والكراسات، بعد إزالة بقايا الطعام والمواد الملوثة.</p></article>
+<article class="card"><div class="icon">🥫</div><h3>المعادن</h3><p>مثل علب الألومنيوم وبعض العبوات المعدنية، بعد تفريغها وتنظيفها.</p></article>
+<article class="card"><div class="icon">🧴</div><h3>البلاستيك والزجاج</h3><p>بعض أنواع العبوات والزجاجات يمكن تدويرها حسب نظام التجميع المحلي.</p></article>
+</div></div></section>
+<section id="steps"><div class="wrap"><div class="section-head"><h2>ابدأ بأربع خطوات سهلة</h2><p>مش لازم تغيّر كل حاجة مرة واحدة. الاستمرار في العادات الصغيرة هو الأهم.</p></div>
+<div class="step-grid">
+<div class="step"><span class="num">الخطوة 01</span><h3>قلّل الاستهلاك</h3><p>اختار المنتجات قليلة التغليف وتجنب الاستخدام لمرة واحدة قدر الإمكان.</p></div>
+<div class="step"><span class="num">الخطوة 02</span><h3>أعد الاستخدام</h3><p>استخدم الأكياس والعلب والأدوات أكثر من مرة بدل رميها.</p></div>
+<div class="step"><span class="num">الخطوة 03</span><h3>افرز المخلفات</h3><p>افصل الورق والمعادن والعبوات عن بقايا الطعام والمخلفات الأخرى.</p></div>
+<div class="step"><span class="num">الخطوة 04</span><h3>سلّمها للتدوير</h3><p>ابحث عن نقطة تجميع موثوقة واتبع شروط قبول المواد لديها.</p></div>
+</div></div></section>
+<section><div class="wrap"><div class="section-head"><h2>كل قطعة ليها قيمة</h2><p>التدوير جزء من الحل، ومعاه تقليل الاستهلاك وإعادة الاستخدام.</p></div>
+<div class="facts"><div class="fact"><strong>قلّل</strong><span>استهلاكك قبل ما تشتري</span></div><div class="fact"><strong>استخدم</strong><span>الحاجة أكتر من مرة</span></div><div class="fact"><strong>افرز</strong><span>وساعد المواد ترجع للدورة</span></div></div></div></section>
+<section id="challenge"><div class="wrap"><div class="challenge"><div><h2>تحدّي الأسبوع الأخضر 🌱</h2><p>اختار عادة واحدة: استخدم زجاجة قابلة لإعادة الاستخدام، أو افرز الورق في البيت، أو أعد استخدام كيس التسوق.</p></div><a class="btn" href="mailto:?subject=تحدي%20الأسبوع%20الأخضر&body=أنا%20هبدأ%20عادة%20صديقة%20للبيئة%20هذا%20الأسبوع!">شارك التحدّي</a></div></div></section>
+</main>
+<footer><div class="wrap"><strong>دَوْرَة ♻</strong><p>معًا نمنح الأشياء فرصة جديدة… ونحافظ على كوكبنا.</p></div></footer>
+</body></html>
